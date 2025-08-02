@@ -3,7 +3,7 @@
 A simple and interactive **Password Strength Checker** built with **HTML, CSS, and JavaScript**, developed as a single-page application (SPA).  
 This project was created by **TOUIL Abderezak** in collaboration with **Selma Hamidi**, a CS student at USTHB.
 
-![Password Checker Screenshot](./screenshot.png) <!-- Replace with actual screenshot path if available -->
+
 
 ## 🚀 Features
 
